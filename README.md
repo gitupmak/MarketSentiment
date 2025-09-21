@@ -94,17 +94,17 @@ mlflow server --host 0.0.0.0 --port 5000
 MLFLOW_TRACKING_URI=https://your-mlflow-server.com
 ```
 
-## Usage
-# Jupyter Notebook Usage
+# Usage
+## Jupyter Notebook Usage
 The complete implementation is provided in a single Jupyter notebook: **assignment-1-MarketSentiment.ipynb**
 
 ### Quick Start with Notebook
 
-#### Open the notebook:
+**Open the notebook:**
 
 bash   jupyter notebook assignment-1-MarketSentiment.ipynb
 
-#### Run all cells sequentially to:
+**Run all cells sequentially to:**
 
 Import dependencies and configure environment
 Initialize the MarketSentimentAnalyzer
@@ -237,4 +237,5 @@ logging.basicConfig(level=logging.DEBUG)
 
 # Run with debug logging
 analyzer = MarketSentimentAnalyzer()
+
 ```
