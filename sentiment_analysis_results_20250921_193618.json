@@ -1,0 +1,46 @@
+{
+  "Apple": {
+    "company_name": "Apple",
+    "stock_code": "AAPL",
+    "newsdesc": "The articles provide a historical overview of Apple's stock price performance over the years, highlighting significant annual percentage changes. The recent data indicates a strong recovery in 2023 with a 49.01% increase, following a challenging 2022.",
+    "sentiment": "Positive",
+    "people_names": [],
+    "places_names": [],
+    "other_companies_referred": [],
+    "related_industries": [
+      "Technology",
+      "Consumer Electronics"
+    ],
+    "market_implications": "The strong performance in 2023 suggests positive investor sentiment and potential for continued growth, particularly with upcoming product launches and innovations. However, the decline in 2022 raises concerns about market volatility and external economic factors that could impact future performance.",
+    "confidence_score": 0.85,
+    "metadata": {
+      "run_id": "24fa3d51f4c445fda2198bf9c57d1db4",
+      "articles_analyzed": 2,
+      "analysis_timestamp": "2025-09-21T19:35:06.547424",
+      "prompt_version": "44919bcd"
+    }
+  },
+  "Tesla": {
+    "company_name": "Tesla",
+    "stock_code": "TSLA",
+    "newsdesc": "Tesla's stock has seen a positive turn, with shares rising 3.6% to around $410, following CEO Elon Musk's purchase of approximately $1 billion worth of the company's stock. This marks a significant recovery for the stock, which had been struggling to maintain higher levels since January.",
+    "sentiment": "Positive",
+    "people_names": [
+      "Elon Musk"
+    ],
+    "places_names": [],
+    "other_companies_referred": [],
+    "related_industries": [
+      "Automotive",
+      "Electric Vehicles"
+    ],
+    "market_implications": "The increase in Tesla's stock price, driven by Musk's significant investment, suggests renewed investor confidence and could attract further buying interest. Additionally, the upcoming earnings report may provide further insights into the company's profitability and growth prospects, influencing future stock performance.",
+    "confidence_score": 0.85,
+    "metadata": {
+      "run_id": "75d4748c167f4b36aba32252262c55ea",
+      "articles_analyzed": 2,
+      "analysis_timestamp": "2025-09-21T19:35:14.847881",
+      "prompt_version": "44919bcd"
+    }
+  }
+}
